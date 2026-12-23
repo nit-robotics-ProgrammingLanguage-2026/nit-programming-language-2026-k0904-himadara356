@@ -1,2 +1,16 @@
 #include <stdio.h>
-int main(void){char s[100];scanf("%s",s);for(int i=0;s[i]!='\0';i++){if(s[i]>='a'&&s[i]<='z')s[i]-=32;else if(s[i]>='A'&&s[i]<='Z')s[i]+=32;}printf("%s",s);return 0;}
+int main(void)
+{
+  char sujimoji[100];
+  scanf("%s",sujimoji);
+  for(int iropu=0;sujimoji[iropu]!='\0';iropu++)
+  {
+    // もし、sujimoji[iropu]に小文字のAからZのとき大文字にする
+    if(sujimoji[iropu]>='a'&&s[iropu]<='z')
+      sujimoji[iropu]-=32;
+      // もし、sujimoji[iropu]に大文字のAからZのとき小文字にする
+    else if(sujimoji[iropu]>='A'&&sujimoji[iropu]<='Z')
+      sujimoji[iropu]+=32;}
+  printf("%s",sujimoji);
+  return 0;
+}
